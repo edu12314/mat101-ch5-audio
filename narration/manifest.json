@@ -1349,10 +1349,10 @@
    "section": "§5.3 · Increasing and decreasing",
    "step_in_scene": 5,
    "chip": "the example",
-   "line": "مثال: f من x يساوي x تكعيب، ناقص تسعة x تربيع، زائد أربعة وعشرين x، ناقص سبعة. نشتق: three x تربيع ناقص تسعة عشر x، زائد أربعة وعشرين، يعني three في x ناقص two في x ناقص أربعة.",
+   "line": "مثال: f من x يساوي x تكعيب، ناقص تسعة x تربيع، زائد أربعة وعشرين x، ناقص سبعة. نشتق: three x تربيع ناقص تمانية عشر x، زائد أربعة وعشرين، يعني three في x ناقص two في x ناقص أربعة.",
    "audio": "audio/step-080.wav",
    "scene_audio": "audio/s13.mp3",
-   "duration_sec": 21.4,
+   "duration_sec": 19.88,
    "screen_katex": "f'(x)=3x^{2}-18x+24=3(x-2)(x-4)",
    "animation": "The derivative lands and factors, its two roots marked.",
    "start_sec": 51.6
@@ -1370,7 +1370,7 @@
    "duration_sec": 12.28,
    "screen_katex": "f'(0)=24,\\qquad f'(3)=-3,\\qquad f'(5)=9",
    "animation": "The three test points land under the number line with their values.",
-   "start_sec": 73.0
+   "start_sec": 71.48
   },
   {
    "index": 82,
@@ -1385,7 +1385,7 @@
    "duration_sec": 17.4,
    "screen_katex": "+\\;\\;2\\;\\;-\\;\\;4\\;\\;+",
    "animation": "The sign chart draws itself and the three arrows follow it.",
-   "start_sec": 85.28
+   "start_sec": 83.76
   },
   {
    "index": 83,
@@ -1400,7 +1400,7 @@
    "duration_sec": 14.24,
    "screen_katex": "\\text{max at }2,\\qquad \\text{min at }4",
    "animation": "The two extrema are marked on the sign chart.",
-   "start_sec": 102.68
+   "start_sec": 101.16
   },
   {
    "index": 84,
@@ -1415,7 +1415,7 @@
    "duration_sec": 14.4,
    "screen_katex": "\\text{any point inside the interval}",
    "animation": "A dot is placed inside each interval, not on its ends.",
-   "start_sec": 116.92
+   "start_sec": 115.4
   },
   {
    "index": 85,
