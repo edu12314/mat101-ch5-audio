@@ -1,0 +1,1499 @@
+{
+ "chapter": 5,
+ "problems": [
+  {
+   "index": 1,
+   "audio": "audio/problem-01.mp3",
+   "duration_sec": 27.76,
+   "correct": "b",
+   "steps": [
+    {
+     "katex": "y=x^{2},\\quad x=1",
+     "narration_ar": "tangent line محتاجة حاجتين: الميل، ونقطة. الميل هو الـ derivative عند النقطة، والنقطة من الدالة نفسها.",
+     "start_sec": 0.0,
+     "duration_sec": 8.44
+    },
+    {
+     "katex": "f'(1)=2",
+     "narration_ar": "الميل: f dash = 2x، وعند 1 = 2.",
+     "start_sec": 8.44,
+     "duration_sec": 4.84
+    },
+    {
+     "katex": "f(1)=1",
+     "narration_ar": "النقطة: f(1) = 1، يعني (1, 1).",
+     "start_sec": 13.28,
+     "duration_sec": 4.76
+    },
+    {
+     "katex": "y=2x-1",
+     "narration_ar": "معادلة الخط: y − 1 = 2(x − 1) → y = 2x − 1، (b).",
+     "start_sec": 18.04,
+     "duration_sec": 9.72
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "audio": "audio/problem-02.mp3",
+   "duration_sec": 17.36,
+   "correct": "b",
+   "steps": [
+    {
+     "katex": "y=x^{3},\\quad x=1",
+     "narration_ar": "نفس الخطوتين: ميل من الـ derivative، ونقطة من الدالة.",
+     "start_sec": 0.0,
+     "duration_sec": 4.4
+    },
+    {
+     "katex": "f'(1)=3",
+     "narration_ar": "الميل: 3x تربيع، وعند 1 = 3.",
+     "start_sec": 4.4,
+     "duration_sec": 4.16
+    },
+    {
+     "katex": "f(1)=1",
+     "narration_ar": "النقطة: (1, 1).",
+     "start_sec": 8.56,
+     "duration_sec": 1.8
+    },
+    {
+     "katex": "y=3x-2",
+     "narration_ar": "y − 1 = 3(x − 1) → y = 3x − 2، (b).",
+     "start_sec": 10.36,
+     "duration_sec": 7.0
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "audio": "audio/problem-03.mp3",
+   "duration_sec": 21.52,
+   "correct": "c",
+   "steps": [
+    {
+     "katex": "m_{\\text{normal}}=-\\dfrac{1}{f'(a)}",
+     "narration_ar": "normal مش tangent. الفرق كله في الميل: الـ normal عمودي على الـ tangent، فميله سالب مقلوب.",
+     "start_sec": 0.0,
+     "duration_sec": 7.4
+    },
+    {
+     "katex": "m=-\\dfrac{1}{2}",
+     "narration_ar": "ميل الـ tangent عند 1 هو 2، فميل الـ normal minus نص.",
+     "start_sec": 7.4,
+     "duration_sec": 5.24
+    },
+    {
+     "katex": "y-1=-\\dfrac{1}{2}(x-1)",
+     "narration_ar": "نفس النقطة (1, 1).",
+     "start_sec": 12.64,
+     "duration_sec": 2.48
+    },
+    {
+     "katex": "y=-\\dfrac{1}{2}x+\\dfrac{3}{2}",
+     "narration_ar": "نرتب: y = minus نص x زائد تلاتة على اتنين، (c).",
+     "start_sec": 15.12,
+     "duration_sec": 6.4
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "audio": "audio/problem-04.mp3",
+   "duration_sec": 22.52,
+   "correct": "d",
+   "steps": [
+    {
+     "katex": "y=\\sqrt{x},\\quad x=4",
+     "narration_ar": "root، فالـ derivative فيها نص، وخد بالك من النقطة.",
+     "start_sec": 0.0,
+     "duration_sec": 3.28
+    },
+    {
+     "katex": "f'(4)=\\dfrac{1}{2\\sqrt{4}}=\\dfrac{1}{4}",
+     "narration_ar": "الميل: 1 على 2 root of x، وعند 4 = 1 على 4.",
+     "start_sec": 3.28,
+     "duration_sec": 5.56
+    },
+    {
+     "katex": "f(4)=2",
+     "narration_ar": "النقطة: root of 4 = 2، يعني (4, 2).",
+     "start_sec": 8.84,
+     "duration_sec": 5.92
+    },
+    {
+     "katex": "y=\\dfrac{1}{4}x+1",
+     "narration_ar": "y − 2 = ربع (x − 4) → y = ربع x زائد 1، (d).",
+     "start_sec": 14.76,
+     "duration_sec": 7.76
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "audio": "audio/problem-05.mp3",
+   "duration_sec": 22.64,
+   "correct": "a",
+   "steps": [
+    {
+     "katex": "y=x^{2}-3x+2",
+     "narration_ar": "نفس الـ route، بس هنا النقطة عند x = 2 بتبقى على المحور.",
+     "start_sec": 0.0,
+     "duration_sec": 5.2
+    },
+    {
+     "katex": "f'(2)=1",
+     "narration_ar": "الميل: 2x ناقص 3، وعند 2 = 1.",
+     "start_sec": 5.2,
+     "duration_sec": 4.4
+    },
+    {
+     "katex": "f(2)=0",
+     "narration_ar": "النقطة: 4 ناقص 6 زائد 2 = 0، يعني (2, 0).",
+     "start_sec": 9.6,
+     "duration_sec": 6.0
+    },
+    {
+     "katex": "y=x-2",
+     "narration_ar": "y − 0 = 1(x − 2) → y = x − 2، (a).",
+     "start_sec": 15.6,
+     "duration_sec": 7.04
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "audio": "audio/problem-06.mp3",
+   "duration_sec": 12.52,
+   "correct": "a",
+   "steps": [
+    {
+     "katex": "y=x^{3}-3x",
+     "narration_ar": "السؤال على الميل بس، مش على المعادلة. فمحتاجين الـ derivative فقط.",
+     "start_sec": 0.0,
+     "duration_sec": 4.32
+    },
+    {
+     "katex": "f'(x)=3x^{2}-3",
+     "narration_ar": "f dash = 3x تربيع ناقص 3.",
+     "start_sec": 4.32,
+     "duration_sec": 3.2
+    },
+    {
+     "katex": "f'(0)=-3",
+     "narration_ar": "عند x = 0: minus 3، (a).",
+     "start_sec": 7.52,
+     "duration_sec": 5.0
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "audio": "audio/problem-07.mp3",
+   "duration_sec": 10.72,
+   "correct": "c",
+   "steps": [
+    {
+     "katex": "v(t)=s'(t)",
+     "narration_ar": "velocity هي الـ derivative بتاعة الـ position. ده معنى الـ derivative في الفيزياء.",
+     "start_sec": 0.0,
+     "duration_sec": 5.32
+    },
+    {
+     "katex": "v(t)=2t+3",
+     "narration_ar": "نشتق: 2t زائد 3.",
+     "start_sec": 5.32,
+     "duration_sec": 2.48
+    },
+    {
+     "katex": "v(2)=7",
+     "narration_ar": "عند t = 2: 7، (c).",
+     "start_sec": 7.8,
+     "duration_sec": 2.92
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "audio": "audio/problem-08.mp3",
+   "duration_sec": 14.88,
+   "correct": "c",
+   "steps": [
+    {
+     "katex": "v(t)=3t^{2}-6",
+     "narration_ar": "نفس الفكرة: velocity = مشتقة الـ position.",
+     "start_sec": 0.0,
+     "duration_sec": 4.04
+    },
+    {
+     "katex": "v(1)=-3",
+     "narration_ar": "عند t = 1: 3 ناقص 6 = minus 3.",
+     "start_sec": 4.04,
+     "duration_sec": 5.08
+    },
+    {
+     "katex": "v(1)=-3",
+     "narration_ar": "الإشارة السالبة معناها إن الجسم بيتحرك في الاتجاه المعاكس، (c).",
+     "start_sec": 9.12,
+     "duration_sec": 5.76
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "audio": "audio/problem-09.mp3",
+   "duration_sec": 8.76,
+   "correct": "d",
+   "steps": [
+    {
+     "katex": "v(t)=10t+2",
+     "narration_ar": "الـ route واحدة: نشتق الـ position.",
+     "start_sec": 0.0,
+     "duration_sec": 2.64
+    },
+    {
+     "katex": "v(3)=32",
+     "narration_ar": "عند t = 3: 30 زائد 2 = 32، (d).",
+     "start_sec": 2.64,
+     "duration_sec": 6.12
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "audio": "audio/problem-10.mp3",
+   "duration_sec": 28.64,
+   "correct": "b",
+   "steps": [
+    {
+     "katex": "s(t)=t^{2}",
+     "narration_ar": "سؤال بيفرق بين حاجتين: المتوسط على مدى، واللحظية عند نقطة.",
+     "start_sec": 0.0,
+     "duration_sec": 5.12
+    },
+    {
+     "katex": "\\dfrac{9-1}{2}=4",
+     "narration_ar": "المتوسط: (s(3) − s(1)) على (3 − 1) = (9 − 1)/2 = 4.",
+     "start_sec": 5.12,
+     "duration_sec": 9.52
+    },
+    {
+     "katex": "s'(2)=4",
+     "narration_ar": "اللحظية: s dash = 2t، وعند 2 = 4.",
+     "start_sec": 14.64,
+     "duration_sec": 5.24
+    },
+    {
+     "katex": "\\text{average}=4,\\quad \\text{instantaneous}=4",
+     "narration_ar": "الاتنين 4، (b). وده مش صدفة: في الدالة التربيعية المتوسط على مدى بيساوي اللحظية عند منتصفه.",
+     "start_sec": 19.88,
+     "duration_sec": 8.76
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "audio": "audio/problem-11.mp3",
+   "duration_sec": 13.2,
+   "correct": "b",
+   "steps": [
+    {
+     "katex": "f'(x)=0",
+     "narration_ar": "critical point معناها: مكان الـ derivative فيه صفر أو مش موجودة. هنا polynomial، فبنحل f dash = 0.",
+     "start_sec": 0.0,
+     "duration_sec": 8.0
+    },
+    {
+     "katex": "2x-4=0",
+     "narration_ar": "f dash = 2x ناقص 4.",
+     "start_sec": 8.0,
+     "duration_sec": 3.24
+    },
+    {
+     "katex": "x=2",
+     "narration_ar": "x = 2، (b).",
+     "start_sec": 11.24,
+     "duration_sec": 1.96
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "audio": "audio/problem-12.mp3",
+   "duration_sec": 15.2,
+   "correct": "d",
+   "steps": [
+    {
+     "katex": "f'(x)=3x^{2}-3",
+     "narration_ar": "تربيعي في الـ derivative بيدي حلين غالبًا، فمتعتمدش على حل واحد.",
+     "start_sec": 0.0,
+     "duration_sec": 5.4
+    },
+    {
+     "katex": "x^{2}=1",
+     "narration_ar": "نساوي بصفر: 3x تربيع = 3، يعني x تربيع = 1.",
+     "start_sec": 5.4,
+     "duration_sec": 5.16
+    },
+    {
+     "katex": "x=\\pm 1",
+     "narration_ar": "x = 1 أو x = minus 1، (d).",
+     "start_sec": 10.56,
+     "duration_sec": 4.64
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "audio": "audio/problem-13.mp3",
+   "duration_sec": 19.92,
+   "correct": "d",
+   "steps": [
+    {
+     "katex": "f'(x)=3x^{2}-12x+9",
+     "narration_ar": "نشتق ونحلل. الـ factoring هنا بيكشف الحلين من غير ما نستخدم القانون.",
+     "start_sec": 0.0,
+     "duration_sec": 5.36
+    },
+    {
+     "katex": "3\\left(x^{2}-4x+3\\right)",
+     "narration_ar": "ناخد 3 عامل مشترك: 3(x تربيع ناقص 4x زائد 3).",
+     "start_sec": 5.36,
+     "duration_sec": 6.44
+    },
+    {
+     "katex": "3(x-1)(x-3)=0",
+     "narration_ar": "نحلل: (x − 1)(x − 3) = 0.",
+     "start_sec": 11.8,
+     "duration_sec": 4.76
+    },
+    {
+     "katex": "x=1,\\ 3",
+     "narration_ar": "x = 1 أو x = 3، (d).",
+     "start_sec": 16.56,
+     "duration_sec": 3.36
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "audio": "audio/problem-14.mp3",
+   "duration_sec": 19.56,
+   "correct": "c",
+   "steps": [
+    {
+     "katex": "f'(x)=4x^{3}-12x^{2}",
+     "narration_ar": "نشتق: 4x تكعيب ناقص 12x تربيع.",
+     "start_sec": 0.0,
+     "duration_sec": 4.8
+    },
+    {
+     "katex": "4x^{2}(x-3)=0",
+     "narration_ar": "ناخد 4x تربيع عامل مشترك: 4x تربيع (x − 3).",
+     "start_sec": 4.8,
+     "duration_sec": 5.76
+    },
+    {
+     "katex": "x=0,\\ 3",
+     "narration_ar": "الحلين: x = 0 (مكرر) وx = 3. الاتنين critical points، حتى لو واحد فيهم مش extremum.",
+     "start_sec": 10.56,
+     "duration_sec": 7.92
+    },
+    {
+     "katex": "x=0,\\ 3",
+     "narration_ar": "يبقى (c).",
+     "start_sec": 18.48,
+     "duration_sec": 1.08
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "audio": "audio/problem-15.mp3",
+   "duration_sec": 21.84,
+   "correct": "d",
+   "steps": [
+    {
+     "katex": "f(x)=x+\\dfrac{4}{x}",
+     "narration_ar": "فيه 1 على x، فمشتقتها سالبة، والـ domain مش كل الأعداد. نشتق الأول.",
+     "start_sec": 0.0,
+     "duration_sec": 6.76
+    },
+    {
+     "katex": "f'(x)=1-\\dfrac{4}{x^{2}}",
+     "narration_ar": "f dash = 1 ناقص 4 على x تربيع.",
+     "start_sec": 6.76,
+     "duration_sec": 4.44
+    },
+    {
+     "katex": "x=\\pm 2",
+     "narration_ar": "نساوي بصفر: x تربيع = 4، يعني x = زائد أو سالب 2.",
+     "start_sec": 11.2,
+     "duration_sec": 5.68
+    },
+    {
+     "katex": "x=\\pm 2",
+     "narration_ar": "والاتنين داخلين في الـ domain، لأن x لا تساوي صفر، (d).",
+     "start_sec": 16.88,
+     "duration_sec": 4.96
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "audio": "audio/problem-16.mp3",
+   "duration_sec": 17.4,
+   "correct": "d",
+   "steps": [
+    {
+     "katex": "f(x)=x^{3}",
+     "narration_ar": "critical point مش معناها extremum. ده الفرق اللي السؤال بيلعب عليه.",
+     "start_sec": 0.0,
+     "duration_sec": 4.88
+    },
+    {
+     "katex": "f'(x)=3x^{2}=0\\;\\Rightarrow\\;x=0",
+     "narration_ar": "f dash = 3x تربيع = 0 عند x = 0 بس.",
+     "start_sec": 4.88,
+     "duration_sec": 5.36
+    },
+    {
+     "katex": "x=0\\ \\text{(no extremum)}",
+     "narration_ar": "ففيه critical point واحدة، (d)، وهي مش local max ولا min، لأن الدالة طالعة على الناحيتين.",
+     "start_sec": 10.24,
+     "duration_sec": 7.16
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "audio": "audio/problem-17.mp3",
+   "duration_sec": 18.56,
+   "correct": "c",
+   "steps": [
+    {
+     "katex": "f(x)=|x-2|",
+     "narration_ar": "absolute value عند الـ vertex مش قابلة للاشتقاق، وده نوع تاني من الـ critical points.",
+     "start_sec": 0.0,
+     "duration_sec": 5.92
+    },
+    {
+     "katex": "f'(2)\\ \\text{does not exist}",
+     "narration_ar": "الـ vertex عند x = 2، وهناك الرسمة بتكسر: الميل من الشمال minus 1، ومن اليمين زائد 1.",
+     "start_sec": 5.92,
+     "duration_sec": 8.2
+    },
+    {
+     "katex": "x=2",
+     "narration_ar": "فـ x = 2 critical point بالـ definition، (c).",
+     "start_sec": 14.12,
+     "duration_sec": 4.44
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "audio": "audio/problem-18.mp3",
+   "duration_sec": 20.28,
+   "correct": "b",
+   "steps": [
+    {
+     "katex": "f'(x)=6x^{2}-6x-12",
+     "narration_ar": "نشتق: 6x تربيع ناقص 6x ناقص 12.",
+     "start_sec": 0.0,
+     "duration_sec": 6.0
+    },
+    {
+     "katex": "x^{2}-x-2=0",
+     "narration_ar": "نقسم على 6: x تربيع ناقص x ناقص 2 = 0.",
+     "start_sec": 6.0,
+     "duration_sec": 5.12
+    },
+    {
+     "katex": "x=2,\\ -1",
+     "narration_ar": "نحلل: (x − 2)(x + 1) = 0، يعني x = 2 أو x = minus 1، (b).",
+     "start_sec": 11.12,
+     "duration_sec": 9.16
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "audio": "audio/problem-19.mp3",
+   "duration_sec": 17.2,
+   "correct": "b",
+   "steps": [
+    {
+     "katex": "f'(x)<0",
+     "narration_ar": "السؤال عن الـ sign بتاع الـ derivative. decreasing معناها f dash أصغر من صفر.",
+     "start_sec": 0.0,
+     "duration_sec": 5.72
+    },
+    {
+     "katex": "2x-4<0",
+     "narration_ar": "f dash = 2x ناقص 4.",
+     "start_sec": 5.72,
+     "duration_sec": 2.84
+    },
+    {
+     "katex": "x<2",
+     "narration_ar": "2x أصغر من 4، يعني x أصغر من 2.",
+     "start_sec": 8.56,
+     "duration_sec": 4.88
+    },
+    {
+     "katex": "x\\in(-\\infty,2)",
+     "narration_ar": "بالـ interval: من minus infinity لـ 2، (b).",
+     "start_sec": 13.44,
+     "duration_sec": 3.76
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "audio": "audio/problem-20.mp3",
+   "duration_sec": 26.32,
+   "correct": "d",
+   "steps": [
+    {
+     "katex": "f'(x)=3x^{2}-3",
+     "narration_ar": "نشتق ونجيب الـ critical points الأول، لأنهم هما اللي بيقسموا الخط لفواصل.",
+     "start_sec": 0.0,
+     "duration_sec": 5.48
+    },
+    {
+     "katex": "x=\\pm 1",
+     "narration_ar": "الـ critical points: x = 1 وx = minus 1. الخط بقى تلات فواصل.",
+     "start_sec": 5.48,
+     "duration_sec": 6.48
+    },
+    {
+     "katex": "f'>0\\ \\text{outside}",
+     "narration_ar": "نختبر إشارة f dash: عند minus 2 موجب، وعند 0 سالب، وعند 2 موجب. يعني موجب بره الـ roots.",
+     "start_sec": 11.96,
+     "duration_sec": 8.76
+    },
+    {
+     "katex": "(-\\infty,-1)\\cup(1,\\infty)",
+     "narration_ar": "يبقى increasing على (−∞,−1) مع (1,∞)، (d).",
+     "start_sec": 20.72,
+     "duration_sec": 5.6
+    }
+   ]
+  },
+  {
+   "index": 21,
+   "audio": "audio/problem-21.mp3",
+   "duration_sec": 12.08,
+   "correct": "b",
+   "steps": [
+    {
+     "katex": "f'(x)=3(x-1)(x-3)",
+     "narration_ar": "نشتق ونجيب الـ critical points: طلعوا 1 و3 من السؤال اللي فات.",
+     "start_sec": 0.0,
+     "duration_sec": 5.28
+    },
+    {
+     "katex": "f'<0\\ \\text{between}",
+     "narration_ar": "الشكل U موجب بره الـ roots، وسالب بينهم.",
+     "start_sec": 5.28,
+     "duration_sec": 3.48
+    },
+    {
+     "katex": "x\\in(1,3)",
+     "narration_ar": "يبقى decreasing بين 1 و3، (b).",
+     "start_sec": 8.76,
+     "duration_sec": 3.32
+    }
+   ]
+  },
+  {
+   "index": 22,
+   "audio": "audio/problem-22.mp3",
+   "duration_sec": 23.84,
+   "correct": "d",
+   "steps": [
+    {
+     "katex": "x>0",
+     "narration_ar": "الـ domain هنا x أكبر من صفر، فالفاصل الوحيد المتاح هو (0, ∞).",
+     "start_sec": 0.0,
+     "duration_sec": 5.6
+    },
+    {
+     "katex": "f'(x)=1-\\dfrac{4}{x^{2}}",
+     "narration_ar": "f dash = 1 ناقص 4 على x تربيع.",
+     "start_sec": 5.6,
+     "duration_sec": 4.52
+    },
+    {
+     "katex": "x^{2}<4\\;\\Rightarrow\\;0<x<2",
+     "narration_ar": "نسأل: إمتى أصغر من صفر؟ لما 4 على x تربيع أكبر من 1، يعني x تربيع أصغر من 4، يعني x أصغر من 2.",
+     "start_sec": 10.12,
+     "duration_sec": 10.84
+    },
+    {
+     "katex": "x\\in(0,2)",
+     "narration_ar": "يبقى decreasing على (0, 2)، (d).",
+     "start_sec": 20.96,
+     "duration_sec": 2.88
+    }
+   ]
+  },
+  {
+   "index": 23,
+   "audio": "audio/problem-23.mp3",
+   "duration_sec": 21.28,
+   "correct": "a",
+   "steps": [
+    {
+     "katex": "f(x)=-x^{2}+2x+3",
+     "narration_ar": "خد بالك: معامل x تربيع سالب هنا، فالـ parabola مفتوح لتحت، والفكرة معكوسة.",
+     "start_sec": 0.0,
+     "duration_sec": 5.8
+    },
+    {
+     "katex": "f'(x)=-2x+2",
+     "narration_ar": "f dash = minus 2x زائد 2.",
+     "start_sec": 5.8,
+     "duration_sec": 4.08
+    },
+    {
+     "katex": "x<1",
+     "narration_ar": "increasing معناها f dash أكبر من صفر: minus 2x زائد 2 أكبر من صفر، يعني x أصغر من 1.",
+     "start_sec": 9.88,
+     "duration_sec": 8.4
+    },
+    {
+     "katex": "x\\in(-\\infty,1)",
+     "narration_ar": "يبقى (−∞, 1)، (a).",
+     "start_sec": 18.28,
+     "duration_sec": 3.0
+    }
+   ]
+  },
+  {
+   "index": 24,
+   "audio": "audio/problem-24.mp3",
+   "duration_sec": 25.04,
+   "correct": "a",
+   "steps": [
+    {
+     "katex": "f'(x)=4x^{2}(x-3)",
+     "narration_ar": "الـ derivative هنا فيها عامل مكرر، والـ sign chart بيتأثر بده.",
+     "start_sec": 0.0,
+     "duration_sec": 4.84
+    },
+    {
+     "katex": "4x^{2}\\ge 0",
+     "narration_ar": "x تربيع دايمًا موجب أو صفر، فالإشارة كلها من (x − 3) ومن الـ 4.",
+     "start_sec": 4.84,
+     "duration_sec": 6.6
+    },
+    {
+     "katex": "f'<0\\ \\text{for }x<3,\\ x\\neq 0",
+     "narration_ar": "يبقى f dash سالبة لما x أصغر من 3، ماعدا عند x = 0 اللي فيها f dash بصفر بس من غير تغيير إشارة.",
+     "start_sec": 11.44,
+     "duration_sec": 8.48
+    },
+    {
+     "katex": "(-\\infty,0)\\cup(0,3)",
+     "narration_ar": "يبقى decreasing على (−∞,0) مع (0,3)، (a).",
+     "start_sec": 19.92,
+     "duration_sec": 5.12
+    }
+   ]
+  },
+  {
+   "index": 25,
+   "audio": "audio/problem-25.mp3",
+   "duration_sec": 15.28,
+   "correct": "b",
+   "steps": [
+    {
+     "katex": "f'(x)=3-3x^{2}",
+     "narration_ar": "نشتق: 3 ناقص 3x تربيع.",
+     "start_sec": 0.0,
+     "duration_sec": 3.2
+    },
+    {
+     "katex": "x^{2}<1",
+     "narration_ar": "f dash أكبر من صفر لما 3x تربيع أصغر من 3، يعني x تربيع أصغر من 1.",
+     "start_sec": 3.2,
+     "duration_sec": 6.28
+    },
+    {
+     "katex": "-1<x<1",
+     "narration_ar": "يعني x بين minus 1 و1.",
+     "start_sec": 9.48,
+     "duration_sec": 2.48
+    },
+    {
+     "katex": "x\\in(-1,1)",
+     "narration_ar": "يبقى increasing على (−1, 1)، (b).",
+     "start_sec": 11.96,
+     "duration_sec": 3.32
+    }
+   ]
+  },
+  {
+   "index": 26,
+   "audio": "audio/problem-26.mp3",
+   "duration_sec": 23.04,
+   "correct": "a",
+   "steps": [
+    {
+     "katex": "f'(x)=\\dfrac{1-x^{2}}{\\left(x^{2}+1\\right)^{2}}",
+     "narration_ar": "الدالة كسرية، فمحتاجين مشتقتها من الـ quotient rule. الـ denominator دايمًا موجب، فإشارة f dash من البسط بس.",
+     "start_sec": 0.0,
+     "duration_sec": 9.04
+    },
+    {
+     "katex": "\\left(x^{2}+1\\right)^{2}>0",
+     "narration_ar": "الـ denominator مربع، فمش بيأثر في الإشارة. البسط 1 ناقص x تربيع.",
+     "start_sec": 9.04,
+     "duration_sec": 6.28
+    },
+    {
+     "katex": "1-x^{2}>0\\;\\Rightarrow\\;|x|<1",
+     "narration_ar": "f dash أكبر من صفر لما x تربيع أصغر من 1.",
+     "start_sec": 15.32,
+     "duration_sec": 4.0
+    },
+    {
+     "katex": "x\\in(-1,1)",
+     "narration_ar": "يبقى increasing على (−1, 1)، (a).",
+     "start_sec": 19.32,
+     "duration_sec": 3.72
+    }
+   ]
+  },
+  {
+   "index": 27,
+   "audio": "audio/problem-27.mp3",
+   "duration_sec": 18.12,
+   "correct": "c",
+   "steps": [
+    {
+     "katex": "f''(x)>0",
+     "narration_ar": "الـ concavity من الـ derivative التانية، مش الأولى. concave up معناها f double dash أكبر من صفر.",
+     "start_sec": 0.0,
+     "duration_sec": 6.68
+    },
+    {
+     "katex": "f''(x)=6x",
+     "narration_ar": "f dash = 3x تربيع، وf double dash = 6x.",
+     "start_sec": 6.68,
+     "duration_sec": 4.96
+    },
+    {
+     "katex": "x>0",
+     "narration_ar": "6x أكبر من صفر لما x أكبر من صفر.",
+     "start_sec": 11.64,
+     "duration_sec": 3.44
+    },
+    {
+     "katex": "x\\in(0,\\infty)",
+     "narration_ar": "يبقى (0, ∞)، (c).",
+     "start_sec": 15.08,
+     "duration_sec": 3.04
+    }
+   ]
+  },
+  {
+   "index": 28,
+   "audio": "audio/problem-28.mp3",
+   "duration_sec": 22.12,
+   "correct": "a",
+   "steps": [
+    {
+     "katex": "f''(x)=0",
+     "narration_ar": "inflection point معناها: الـ concavity بتتغير عندها. فالـ route هو f double dash.",
+     "start_sec": 0.0,
+     "duration_sec": 5.56
+    },
+    {
+     "katex": "f''(x)=6x",
+     "narration_ar": "f dash = 3x تربيع ناقص 3، وf double dash = 6x.",
+     "start_sec": 5.56,
+     "duration_sec": 6.16
+    },
+    {
+     "katex": "x=0",
+     "narration_ar": "6x = 0 عند x = 0، والإشارة بتتغير من سالب لموجب حوالين الصفر، فالتغير حقيقي.",
+     "start_sec": 11.72,
+     "duration_sec": 7.04
+    },
+    {
+     "katex": "x=0",
+     "narration_ar": "يبقى inflection عند x = 0، (a).",
+     "start_sec": 18.76,
+     "duration_sec": 3.36
+    }
+   ]
+  },
+  {
+   "index": 29,
+   "audio": "audio/problem-29.mp3",
+   "duration_sec": 18.2,
+   "correct": "c",
+   "steps": [
+    {
+     "katex": "f''(x)=12x^{2}",
+     "narration_ar": "نحسب f double dash ونسأل: هل بتتغير إشارتها فعلًا؟",
+     "start_sec": 0.0,
+     "duration_sec": 4.36
+    },
+    {
+     "katex": "12x^{2}\\ge 0",
+     "narration_ar": "x تربيع دايمًا أكبر من أو يساوي صفر، فـ f double dash مش سالبة أبدًا.",
+     "start_sec": 4.36,
+     "duration_sec": 5.44
+    },
+    {
+     "katex": "\\text{no change of concavity}",
+     "narration_ar": "عند x = 0 بتساوي صفر، لكن الإشارة مش بتتغير: موجبة على الناحيتين. يبقى مفيش inflection.",
+     "start_sec": 9.8,
+     "duration_sec": 8.4
+    }
+   ]
+  },
+  {
+   "index": 30,
+   "audio": "audio/problem-30.mp3",
+   "duration_sec": 19.24,
+   "correct": "d",
+   "steps": [
+    {
+     "katex": "f''(x)<0",
+     "narration_ar": "concave down معناها f double dash أصغر من صفر.",
+     "start_sec": 0.0,
+     "duration_sec": 3.88
+    },
+    {
+     "katex": "f''(x)=6x-12",
+     "narration_ar": "f dash = 3x تربيع ناقص 12x زائد 9، وf double dash = 6x ناقص 12.",
+     "start_sec": 3.88,
+     "duration_sec": 7.4
+    },
+    {
+     "katex": "x<2",
+     "narration_ar": "6x ناقص 12 أصغر من صفر، يعني x أصغر من 2.",
+     "start_sec": 11.28,
+     "duration_sec": 5.0
+    },
+    {
+     "katex": "x\\in(-\\infty,2)",
+     "narration_ar": "يبقى (−∞, 2)، (d).",
+     "start_sec": 16.28,
+     "duration_sec": 2.96
+    }
+   ]
+  },
+  {
+   "index": 31,
+   "audio": "audio/problem-31.mp3",
+   "duration_sec": 9.4,
+   "correct": "d",
+   "steps": [
+    {
+     "katex": "f''(x)=2",
+     "narration_ar": "نحسب f double dash للتربيعية.",
+     "start_sec": 0.0,
+     "duration_sec": 2.76
+    },
+    {
+     "katex": "2>0",
+     "narration_ar": "2 أكبر من صفر دايمًا، مهما كان x.",
+     "start_sec": 2.76,
+     "duration_sec": 3.4
+    },
+    {
+     "katex": "(-\\infty,\\infty)",
+     "narration_ar": "يبقى concave up على كل الأعداد، (d).",
+     "start_sec": 6.16,
+     "duration_sec": 3.24
+    }
+   ]
+  },
+  {
+   "index": 32,
+   "audio": "audio/problem-32.mp3",
+   "duration_sec": 22.36,
+   "correct": "c",
+   "steps": [
+    {
+     "katex": "f'(x)=2x-4",
+     "narration_ar": "critical point لوحدها مش كفاية. لازم نتأكد إن الإشارة بتتغير: من سالب لموجب معناها local min.",
+     "start_sec": 0.0,
+     "duration_sec": 7.84
+    },
+    {
+     "katex": "f'(2)=0",
+     "narration_ar": "الـ critical point عند x = 2.",
+     "start_sec": 7.84,
+     "duration_sec": 3.04
+    },
+    {
+     "katex": "f':\\ -\\,0\\,+",
+     "narration_ar": "قبل 2: f dash سالبة. بعد 2: موجبة. يعني الدالة نازلة وبعدين طالعة، يبقى min.",
+     "start_sec": 10.88,
+     "duration_sec": 8.4
+    },
+    {
+     "katex": "x=2",
+     "narration_ar": "يبقى local min عند x = 2، (c).",
+     "start_sec": 19.28,
+     "duration_sec": 3.08
+    }
+   ]
+  },
+  {
+   "index": 33,
+   "audio": "audio/problem-33.mp3",
+   "duration_sec": 22.96,
+   "correct": "d",
+   "steps": [
+    {
+     "katex": "f'(x)=3x^{2}-3=0\\;\\Rightarrow\\;x=\\pm 1",
+     "narration_ar": "الـ critical points هنا اتنين: 1 وminus 1. لازم نحدد مين فيهم max ومين min.",
+     "start_sec": 0.0,
+     "duration_sec": 6.76
+    },
+    {
+     "katex": "f':\\ +\\,-\\,",
+     "narration_ar": "عند minus 2: f dash موجبة. بين minus 1 و1: سالبة. بعد 1: موجبة.",
+     "start_sec": 6.76,
+     "duration_sec": 6.48
+    },
+    {
+     "katex": "x=-1",
+     "narration_ar": "من موجب لسالب عند minus 1، يعني local max هناك.",
+     "start_sec": 13.24,
+     "duration_sec": 4.88
+    },
+    {
+     "katex": "f(-1)=2",
+     "narration_ar": "يبقى (d). والقيمة نفسها f(minus 1) = 2.",
+     "start_sec": 18.12,
+     "duration_sec": 4.84
+    }
+   ]
+  },
+  {
+   "index": 34,
+   "audio": "audio/problem-34.mp3",
+   "duration_sec": 22.64,
+   "correct": "d",
+   "steps": [
+    {
+     "katex": "f'(0)=0",
+     "narration_ar": "f dash = 3x تربيع، وبتساوي صفر عند x = 0. ففيه critical point، والسؤال هل هي extremum؟",
+     "start_sec": 0.0,
+     "duration_sec": 9.16
+    },
+    {
+     "katex": "f'>0\\ \\text{both sides}",
+     "narration_ar": "الإشارة: x تربيع موجبة على الناحيتين، فالـ derivative موجبة قبل الصفر وبعده.",
+     "start_sec": 9.16,
+     "duration_sec": 6.28
+    },
+    {
+     "katex": "\\text{no sign change}",
+     "narration_ar": "يعني الدالة طالعة باستمرار، بتبطأ عند الصفر وبعدين تكمل. مفيش انعكاس، فمفيش extremum.",
+     "start_sec": 15.44,
+     "duration_sec": 7.2
+    }
+   ]
+  },
+  {
+   "index": 35,
+   "audio": "audio/problem-35.mp3",
+   "duration_sec": 21.72,
+   "correct": "c",
+   "steps": [
+    {
+     "katex": "f(x)=-x^{2}+2x+3",
+     "narration_ar": "معامل x تربيع سالب، فالـ parabola مفتوح لتحت، فالمتوقع max عند الـ vertex.",
+     "start_sec": 0.0,
+     "duration_sec": 6.52
+    },
+    {
+     "katex": "f'(1)=0",
+     "narration_ar": "f dash = minus 2x زائد 2 = 0 عند x = 1.",
+     "start_sec": 6.52,
+     "duration_sec": 6.68
+    },
+    {
+     "katex": "f':\\ +\\,-",
+     "narration_ar": "الإشارة: موجبة قبل 1 وسالبة بعدها، يبقى max.",
+     "start_sec": 13.2,
+     "duration_sec": 4.28
+    },
+    {
+     "katex": "f(1)=4",
+     "narration_ar": "والقيمة f(1) = 4، (c).",
+     "start_sec": 17.48,
+     "duration_sec": 4.24
+    }
+   ]
+  },
+  {
+   "index": 36,
+   "audio": "audio/problem-36.mp3",
+   "duration_sec": 25.04,
+   "correct": "d",
+   "steps": [
+    {
+     "katex": "f'(x)=4x^{2}(x-3)",
+     "narration_ar": "الـ critical points طلعوا 0 و3. المطلوب نحدد أيهم min.",
+     "start_sec": 0.0,
+     "duration_sec": 7.08
+    },
+    {
+     "katex": "x=0:\\ \\text{no change}",
+     "narration_ar": "عند 0: الإشارة مش بتتغير، لأن العامل مربع. فمفيش extremum هناك.",
+     "start_sec": 7.08,
+     "duration_sec": 5.44
+    },
+    {
+     "katex": "x=3:\\ -\\,+",
+     "narration_ar": "عند 3: الإشارة من سالب لموجب، يبقى local min.",
+     "start_sec": 12.52,
+     "duration_sec": 4.2
+    },
+    {
+     "katex": "f(3)=-27",
+     "narration_ar": "والقيمة f(3) = 81 ناقص 108 = minus 27، (d).",
+     "start_sec": 16.72,
+     "duration_sec": 8.32
+    }
+   ]
+  },
+  {
+   "index": 37,
+   "audio": "audio/problem-37.mp3",
+   "duration_sec": 21.16,
+   "correct": "a",
+   "steps": [
+    {
+     "katex": "f'(x)=1-\\dfrac{4}{x^{2}}=0\\;\\Rightarrow\\;x=2",
+     "narration_ar": "الـ critical point من f dash = 0، وهي x = 2 في الـ domain الموجب.",
+     "start_sec": 0.0,
+     "duration_sec": 6.52
+    },
+    {
+     "katex": "f'(1)<0,\\ f'(3)>0",
+     "narration_ar": "الإشارة: عند 1 سالبة (1 ناقص 4)، وعند 3 موجبة (1 ناقص 4 على 9).",
+     "start_sec": 6.52,
+     "duration_sec": 7.32
+    },
+    {
+     "katex": "x=2",
+     "narration_ar": "من سالب لموجب، يبقى local min عند 2.",
+     "start_sec": 13.84,
+     "duration_sec": 3.6
+    },
+    {
+     "katex": "f(2)=4",
+     "narration_ar": "والقيمة 2 زائد 2 = 4، (a).",
+     "start_sec": 17.44,
+     "duration_sec": 3.72
+    }
+   ]
+  },
+  {
+   "index": 38,
+   "audio": "audio/problem-38.mp3",
+   "duration_sec": 30.6,
+   "correct": "b",
+   "steps": [
+    {
+     "katex": "[0,3]",
+     "narration_ar": "على interval مقفول، الـ absolute extrema بتيجي من مكانين: الـ critical points جوه، والـ endpoints. ننسى واحد منهم = إجابة غلط.",
+     "start_sec": 0.0,
+     "duration_sec": 9.92
+    },
+    {
+     "katex": "f(2)=-3",
+     "narration_ar": "الـ critical point عند x = 2، وقيمتها minus 3.",
+     "start_sec": 9.92,
+     "duration_sec": 4.8
+    },
+    {
+     "katex": "f(0)=1,\\quad f(3)=-2",
+     "narration_ar": "الـ endpoints: f(0) = 1، وf(3) = 9 ناقص 12 زائد 1 = minus 2.",
+     "start_sec": 14.72,
+     "duration_sec": 10.64
+    },
+    {
+     "katex": "\\max=1",
+     "narration_ar": "نقارن التلاتة: الأكبر 1 عند x = 0، (b).",
+     "start_sec": 25.36,
+     "duration_sec": 5.24
+    }
+   ]
+  },
+  {
+   "index": 39,
+   "audio": "audio/problem-39.mp3",
+   "duration_sec": 22.52,
+   "correct": "a",
+   "steps": [
+    {
+     "katex": "[0,2]",
+     "narration_ar": "نفس الـ route: الـ critical points جوه الـ interval، والـ endpoints.",
+     "start_sec": 0.0,
+     "duration_sec": 4.68
+    },
+    {
+     "katex": "x=1\\ \\text{only}",
+     "narration_ar": "f dash = 3x تربيع ناقص 3 = 0 عند x = 1 (والسالب بره الـ interval).",
+     "start_sec": 4.68,
+     "duration_sec": 8.88
+    },
+    {
+     "katex": "0,\\ -2,\\ 2",
+     "narration_ar": "القيم: f(0) = 0، f(1) = minus 2، f(2) = 2.",
+     "start_sec": 13.56,
+     "duration_sec": 6.52
+    },
+    {
+     "katex": "\\min=-2",
+     "narration_ar": "الأصغر minus 2، (a).",
+     "start_sec": 20.08,
+     "duration_sec": 2.44
+    }
+   ]
+  },
+  {
+   "index": 40,
+   "audio": "audio/problem-40.mp3",
+   "duration_sec": 23.2,
+   "correct": "a",
+   "steps": [
+    {
+     "katex": "f'(x)=3x^{2}",
+     "narration_ar": "f dash = 3x تربيع، وبتساوي صفر عند 0 بس. لكن مش لازم تقف عند الـ critical point.",
+     "start_sec": 0.0,
+     "duration_sec": 8.4
+    },
+    {
+     "katex": "-1,\\ 0,\\ 8",
+     "narration_ar": "القيم: f(minus 1) = minus 1، f(0) = 0، f(2) = 8.",
+     "start_sec": 8.4,
+     "duration_sec": 8.2
+    },
+    {
+     "katex": "\\max=8",
+     "narration_ar": "الأكبر 8، (a). والدالة هنا طالعة دايمًا، فالمتوقع إن الـ max عند الطرف اليمين.",
+     "start_sec": 16.6,
+     "duration_sec": 6.6
+    }
+   ]
+  },
+  {
+   "index": 41,
+   "audio": "audio/problem-41.mp3",
+   "duration_sec": 16.04,
+   "correct": "b",
+   "steps": [
+    {
+     "katex": "f(1)=-1",
+     "narration_ar": "الـ critical point عند x = 1، وقيمتها minus 1.",
+     "start_sec": 0.0,
+     "duration_sec": 5.24
+    },
+    {
+     "katex": "f(0)=0,\\quad f(3)=3",
+     "narration_ar": "الـ endpoints: f(0) = 0، f(3) = 9 ناقص 6 = 3.",
+     "start_sec": 5.24,
+     "duration_sec": 7.32
+    },
+    {
+     "katex": "\\max=3",
+     "narration_ar": "الأكبر 3 عند x = 3، (b).",
+     "start_sec": 12.56,
+     "duration_sec": 3.48
+    }
+   ]
+  },
+  {
+   "index": 42,
+   "audio": "audio/problem-42.mp3",
+   "duration_sec": 24.08,
+   "correct": "b",
+   "steps": [
+    {
+     "katex": "f'(x)=6x^{2}-6x-12=6(x-2)(x+1)",
+     "narration_ar": "الـ critical points طلعوا minus 1 و2، والاتنين جوه الـ interval. زائد الطرفين.",
+     "start_sec": 0.0,
+     "duration_sec": 6.28
+    },
+    {
+     "katex": "f(-1)=7,\\quad f(2)=-20",
+     "narration_ar": "القيم عند الـ critical points: f(minus 1) = 7، f(2) = minus 20.",
+     "start_sec": 6.28,
+     "duration_sec": 7.2
+    },
+    {
+     "katex": "f(-2)=-4,\\quad f(3)=-9",
+     "narration_ar": "والـ endpoints: f(minus 2) = minus 4، f(3) = minus 9.",
+     "start_sec": 13.48,
+     "duration_sec": 6.44
+    },
+    {
+     "katex": "\\max=7",
+     "narration_ar": "الأكبر 7 عند x = minus 1، (b).",
+     "start_sec": 19.92,
+     "duration_sec": 4.16
+    }
+   ]
+  },
+  {
+   "index": 43,
+   "audio": "audio/problem-43.mp3",
+   "duration_sec": 31.16,
+   "correct": "a",
+   "steps": [
+    {
+     "katex": "\\text{read left to right}",
+     "narration_ar": "السؤال مش بيطلب اشتقاق، بيطلب قراءة الرسمة. الـ route: نمشي من الشمال لليمين ونشوف فين الخط بينزل.",
+     "start_sec": 0.0,
+     "duration_sec": 7.64
+    },
+    {
+     "katex": "]-4,1[\\ \\text{increasing}",
+     "narration_ar": "من minus 4 لـ 1 الرسمة طالعة: القطعة الأولى طالعة، ونص الدايرة الأول كمان طالع لحد قمته عند x = 1.",
+     "start_sec": 7.64,
+     "duration_sec": 8.8
+    },
+    {
+     "katex": "]1,5[\\ \\text{decreasing}",
+     "narration_ar": "من 1 لـ 3 نص الدايرة بينزل، ومن 3 لـ 5 القطعة بينزل. الاتنين متصلين، فالنزول واحد من 1 لـ 5.",
+     "start_sec": 16.44,
+     "duration_sec": 8.64
+    },
+    {
+     "katex": "]1,5[",
+     "narration_ar": "من 5 لـ 6 الرسمة طلعت تاني، فمش داخلة. يبقى ]1, 5[، (a).",
+     "start_sec": 25.08,
+     "duration_sec": 6.08
+    }
+   ]
+  },
+  {
+   "index": 44,
+   "audio": "audio/problem-44.mp3",
+   "duration_sec": 16.04,
+   "correct": "b",
+   "steps": [
+    {
+     "katex": "f'(c)=0,\\quad f''(c)>0",
+     "narration_ar": "ده الـ second derivative test بالحرف: الـ critical point من f dash، ونوعه من f double dash.",
+     "start_sec": 0.0,
+     "duration_sec": 5.2
+    },
+    {
+     "katex": "f''>0\\ \\Rightarrow\\ \\text{concave up}",
+     "narration_ar": "f double dash موجبة معناها concave up، يعني الرسمة بتعمل وادي، فالـ critical point في القاع.",
+     "start_sec": 5.2,
+     "duration_sec": 7.4
+    },
+    {
+     "katex": "\\text{local minimum}",
+     "narration_ar": "وادي معناها local minimum، (b).",
+     "start_sec": 12.6,
+     "duration_sec": 3.44
+    }
+   ]
+  },
+  {
+   "index": 45,
+   "audio": "audio/problem-45.mp3",
+   "duration_sec": 26.2,
+   "correct": "c",
+   "steps": [
+    {
+     "katex": "\\text{read left to right}",
+     "narration_ar": "نفس القراءة من الشمال لليمين، بس هنا الرسمة بتطلع وتنزل أكتر من مرة، فالـ answer هيبقى union.",
+     "start_sec": 0.0,
+     "duration_sec": 7.44
+    },
+    {
+     "katex": "]-4,-2[\\ \\text{decreasing}",
+     "narration_ar": "من minus 4 لـ minus 2 القطعة بينزل.",
+     "start_sec": 7.44,
+     "duration_sec": 4.04
+    },
+    {
+     "katex": "]0,2[\\ \\text{decreasing}",
+     "narration_ar": "من minus 2 لـ 0 نص الدايرة طالع، ومن 0 لـ 2 بينزل.",
+     "start_sec": 11.48,
+     "duration_sec": 6.72
+    },
+    {
+     "katex": "]-4,-2[\\cup]0,2[\\cup]4,6[",
+     "narration_ar": "من 2 لـ 4 القطعة طالعة، ومن 4 لـ 6 بينزل. يبقى تلات قطع نازلة، (c).",
+     "start_sec": 18.2,
+     "duration_sec": 8.0
+    }
+   ]
+  },
+  {
+   "index": 46,
+   "audio": "audio/problem-46.mp3",
+   "duration_sec": 17.44,
+   "correct": "c",
+   "steps": [
+    {
+     "katex": "\\text{graph of }f'",
+     "narration_ar": "الرسمة المعطاة هي f dash، مش f. فبنقرا منها إشارة الـ derivative، مش قيم الدالة.",
+     "start_sec": 0.0,
+     "duration_sec": 6.48
+    },
+    {
+     "katex": "f':\\ -\\,+",
+     "narration_ar": "قبل 2: f dash سالبة، يعني f نازلة. بعد 2: موجبة، يعني طالعة.",
+     "start_sec": 6.48,
+     "duration_sec": 6.48
+    },
+    {
+     "katex": "\\text{local minimum}",
+     "narration_ar": "نزول وبعدين طلوع = وادي = local minimum، (c).",
+     "start_sec": 12.96,
+     "duration_sec": 4.48
+    }
+   ]
+  },
+  {
+   "index": 47,
+   "audio": "audio/problem-47.mp3",
+   "duration_sec": 30.68,
+   "correct": "a",
+   "steps": [
+    {
+     "katex": "x+y=10",
+     "narration_ar": "optimisation كلمة معناها: عندنا قيد، وعايزين نكبّر أو نصغّر حاجة. الخطوة الأولى نكتب الحاجة اللي عايزين نكبّرها بدالة في متغير واحد.",
+     "start_sec": 0.0,
+     "duration_sec": 10.48
+    },
+    {
+     "katex": "P(x)=10x-x^{2}",
+     "narration_ar": "الـ product: P = x(10 − x) = 10x ناقص x تربيع.",
+     "start_sec": 10.48,
+     "duration_sec": 6.92
+    },
+    {
+     "katex": "P'(x)=10-2x=0\\;\\Rightarrow\\;x=5",
+     "narration_ar": "نشتق ونساوي بصفر: 10 ناقص 2x = 0، يعني x = 5، ويبقى y = 5.",
+     "start_sec": 17.4,
+     "duration_sec": 8.28
+    },
+    {
+     "katex": "P(5)=25",
+     "narration_ar": "الـ product = 25، (a). وده دايمًا بيحصل عند التساوي.",
+     "start_sec": 25.68,
+     "duration_sec": 5.0
+    }
+   ]
+  },
+  {
+   "index": 48,
+   "audio": "audio/problem-48.mp3",
+   "duration_sec": 25.4,
+   "correct": "c",
+   "steps": [
+    {
+     "katex": "2x+2y=20\\;\\Rightarrow\\;x+y=10",
+     "narration_ar": "القيد: المحيط 20. يعني 2x زائد 2y = 20، أو x + y = 10.",
+     "start_sec": 0.0,
+     "duration_sec": 7.0
+    },
+    {
+     "katex": "A(x)=x(10-x)=10x-x^{2}",
+     "narration_ar": "عايزين نكبّر المساحة: A = xy، ونعوّض y = 10 − x.",
+     "start_sec": 7.0,
+     "duration_sec": 7.0
+    },
+    {
+     "katex": "A'(x)=10-2x=0",
+     "narration_ar": "نشتق: 10 ناقص 2x = 0، يعني x = 5، وy = 5.",
+     "start_sec": 14.0,
+     "duration_sec": 7.8
+    },
+    {
+     "katex": "A=25",
+     "narration_ar": "أكبر مساحة 25، وده مربع، (c).",
+     "start_sec": 21.8,
+     "duration_sec": 3.6
+    }
+   ]
+  },
+  {
+   "index": 49,
+   "audio": "audio/problem-49.mp3",
+   "duration_sec": 31.08,
+   "correct": "a",
+   "steps": [
+    {
+     "katex": "xy=36",
+     "narration_ar": "هنا القيد مساحة، والمطلوب تصغير المحيط. يعني نكتب المحيط بدالة في متغير واحد.",
+     "start_sec": 0.0,
+     "duration_sec": 6.52
+    },
+    {
+     "katex": "P(x)=2x+\\dfrac{72}{x}",
+     "narration_ar": "المحيط: P = 2x زائد 2y، ونعوّض y = 36 على x.",
+     "start_sec": 6.52,
+     "duration_sec": 6.84
+    },
+    {
+     "katex": "P'(x)=2-\\dfrac{72}{x^{2}}=0\\;\\Rightarrow\\;x=6",
+     "narration_ar": "نشتق: 2 ناقص 72 على x تربيع = 0، يعني x تربيع = 36، يعني x = 6، وy = 6.",
+     "start_sec": 13.36,
+     "duration_sec": 14.12
+    },
+    {
+     "katex": "P=24",
+     "narration_ar": "أقل محيط = 24، (a).",
+     "start_sec": 27.48,
+     "duration_sec": 3.6
+    }
+   ]
+  },
+  {
+   "index": 50,
+   "audio": "audio/problem-50.mp3",
+   "duration_sec": 29.92,
+   "correct": "a",
+   "steps": [
+    {
+     "katex": "x+2y=40",
+     "narration_ar": "القيد هنا مختلف: الحيط بيلغي ضلع كامل، فالتسييج لتلات أضلاع بس.",
+     "start_sec": 0.0,
+     "duration_sec": 5.56
+    },
+    {
+     "katex": "A(y)=y(40-2y)=40y-2y^{2}",
+     "narration_ar": "المساحة: A = x y، ونعوّض x = 40 ناقص 2y.",
+     "start_sec": 5.56,
+     "duration_sec": 5.88
+    },
+    {
+     "katex": "A'(y)=40-4y=0",
+     "narration_ar": "نشتق: 40 ناقص 4y = 0، يعني y = 10، ويبقى x = 20.",
+     "start_sec": 11.44,
+     "duration_sec": 9.52
+    },
+    {
+     "katex": "A=200",
+     "narration_ar": "المساحة = 20 في 10 = 200، (a). وخد بالك: أوسع من الـ 100 اللي كانت هتطلع لو التسييج على أربع أضلاع.",
+     "start_sec": 20.96,
+     "duration_sec": 8.96
+    }
+   ]
+  }
+ ],
+ "total_runtime_sec": 1044.7,
+ "total_mmss": "17:24"
+}
